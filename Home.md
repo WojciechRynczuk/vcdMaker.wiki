@@ -15,7 +15,7 @@
 3. Windows installer
 	1. Update.
 	2. Change icon to vcdMaker.
-        3. **Remove hand written installer. Use CMake CPack WiX generator.**
+	3. **Remove hand written installer. Use CMake CPack WiX generator.**
 4. Demo
 	1. Update mbed applications so as to present the merging feature - two boards needed.
 5. Video
