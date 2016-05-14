@@ -3,10 +3,8 @@
 1. vcdMaker
 	1. Refactoring.
 	2. Linux port
-		- make build - build application
-		- make install - build, copy the application, install man pages and update PATH
-		- make clean
-		- make remove - remove install
+                - Compile warning-free with GCC.
+                - **Use CMake for everything.**
 	3. New features
 		- Add line counter signal.
 		- Module for reading VCD files.
@@ -14,9 +12,10 @@
 		- Maybe? Batch script for the automatic download and installation of the GtkWave.
 2. Documentation
 	1. Update - new features.
-3. Installer
+3. Windows installer
 	1. Update.
 	2. Change icon to vcdMaker.
+        3. **Remove hand written installer. Use CMake CPack WiX generator.**
 4. Demo
 	1. Update mbed applications so as to present the merging feature - two boards needed.
 5. Video
