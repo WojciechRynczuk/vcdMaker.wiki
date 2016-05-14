@@ -14,10 +14,10 @@
         - Merging VCD files - merging mechanism and the CLI extension.
         - Maybe? Batch script for the automatic download and installation of the GtkWave.
 2. CMake
-    - Use CMake for building on both Linux and Windows.
-    - Use CMake for MSVC project on Windows.
-    - Use CMake CPack WiX generator to create Windows installer.
-    - Remove current MSVC project and WiX installer.
+    - Use CMake for building on Linux.
+    - (Optional) Use CMake for MSVC project on Windows.
+    - (Optional) Use CMake CPack WiX generator to create Windows installer.
+    - (Optional) Remove current MSVC project and WiX installer.
 3. Documentation
     1. Update - new features.
 4. Windows installer
