@@ -1,29 +1,36 @@
 ## R2 plan
 
 1. vcdMaker
-	1. Refactoring.
-	2. Linux port
-                - Compile warning-free with GCC.
-                - **Use CMake for everything.**
-	3. New features
-		- Add line counter signal.
-		- Module for reading VCD files.
-		- Merging VCD files - merging mechanism and the CLI extension.
-		- Maybe? Batch script for the automatic download and installation of the GtkWave.
-2. Documentation
-	1. Update - new features.
-3. Windows installer
-	1. Update.
-	2. Change icon to vcdMaker.
-	3. **Remove hand written installer. Use CMake CPack WiX generator.**
-4. Demo
-	1. Update mbed applications so as to present the merging feature - two boards needed.
-5. Video
-	1. Introduction to the next release.
-	2. Line counting demo.
-	3. Merging demo.
-6. WWW
-	1. Update release information.
-	2. Create 'Links' section.
-	3. Update Video section.
-	4. Maybe? 'Team' section.
+    1. Refactoring.
+    2. Linux port
+        - ~~make build - build application~~
+        - ~~make install - build, copy the application, install man pages and update PATH~~
+        - ~~make clean~~
+        - ~~make remove - remove install~~
+        - Compile warning-free with GCC.
+    3. New features
+        - Add line counter signal.
+        - Module for reading VCD files.
+        - Merging VCD files - merging mechanism and the CLI extension.
+        - Maybe? Batch script for the automatic download and installation of the GtkWave.
+2. CMake
+    - Use CMake for building on both Linux and Windows.
+    - Use CMake for MSVC project on Windows.
+    - Use CMake CPack WiX generator to create Windows installer.
+    - Remove current MSVC project and WiX installer.
+3. Documentation
+    1. Update - new features.
+4. Windows installer
+    1. Update.
+    2. Change icon to vcdMaker.
+5. Demo
+    1. Update mbed applications so as to present the merging feature - two boards needed.
+6. Video
+    1. Introduction to the next release.
+    2. Line counting demo.
+    3. Merging demo.
+7. WWW
+    1. Update release information.
+    2. Create 'Links' section.
+    3. Update Video section.
+    4. Maybe? 'Team' section.
