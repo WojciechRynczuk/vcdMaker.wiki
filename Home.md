@@ -1,20 +1,20 @@
 ## R2 plan
 
 1. vcdMaker
-    1. Refactoring.
-    2. Linux port
+    1. ~~Refactoring.~~
+    2. ~~Linux port~~
         - ~~make build - build application~~
         - ~~make install - build, copy the application, install man pages and update PATH~~
         - ~~make clean~~
         - ~~make remove - remove install~~
-        - Compile warning-free with GCC.
+        - ~~Compile warning-free with GCC.~~
     3. New features
-        - Add line counter signal.
+        - ~~Add line counter signal.~~
         - Module for reading VCD files.
         - Merging VCD files - merging mechanism and the CLI extension.
         - Maybe? Batch script for the automatic download and installation of the GtkWave.
 2. CMake
-    - Use CMake for building on Linux.
+    - ~~Use CMake for building on Linux.~~
     - (Optional) Use CMake for MSVC project on Windows.
     - (Optional) Use CMake CPack WiX generator to create Windows installer.
     - (Optional) Remove current MSVC project and WiX installer.
