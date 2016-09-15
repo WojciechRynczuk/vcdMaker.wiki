@@ -12,7 +12,7 @@
         - ~~Add line counter signal.~~
         - Module for reading VCD files.
         - Merging VCD files - merging mechanism and the CLI extension.
-        - Maybe? Batch script for the automatic download and installation of the GtkWave.
+        - (Optional) Batch script for the automatic download and installation of the GtkWave.
 2. CMake
     - ~~Use CMake for building on Linux.~~
     - (Optional) Use CMake for MSVC project on Windows.
@@ -20,11 +20,11 @@
     - (Optional) Remove current MSVC project and WiX installer.
 3. Documentation
     1. Update - new features.
-4. Windows installer
-    1. Update.
-    2. Change icon to vcdMaker.
-5. Demo
-    1. Update mbed applications so as to present the merging feature - two boards needed.
+4. ~~Windows installer~~
+    1. ~~Update.~~
+    2. ~~Change icon to vcdMaker.~~
+5. ~~Demo~~
+    1. ~~Update mbed applications so as to present the merging feature - two boards needed.~~
 6. Video
     1. Introduction to the next release.
     2. Line counting demo.
