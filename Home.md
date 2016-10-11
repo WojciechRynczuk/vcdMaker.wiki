@@ -11,7 +11,8 @@
     3. New features
         - ~~Add line counter signal.~~
         - Tracing events
-          Log format: #{timestamp} {EventName} e
+          Log format: 
+          #{timestamp} {EventName} e
           E.g. #1020 TopModule.SubModule.MyEvent e
           In the VCD file:
           No footprint needed.
