@@ -9,3 +9,5 @@ You can contact us via <a href="mailto:vcdmaker@mail.com">e-mail</a>.
 Master branch: [![Build Status](https://travis-ci.org/WojciechRynczuk/vcdMaker.svg?branch=master)](https://travis-ci.org/WojciechRynczuk/vcdMaker)
 
 Development branch: [![Build Status](https://travis-ci.org/WojciechRynczuk/vcdMaker.svg?branch=v3_release)](https://travis-ci.org/WojciechRynczuk/vcdMaker)
+
+Coverity Scan: [![Coverity Scan Build Status](https://scan.coverity.com/projects/11276/badge.svg)](https://scan.coverity.com/projects/vcdmaker)
