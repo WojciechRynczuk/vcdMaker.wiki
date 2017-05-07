@@ -19,7 +19,7 @@ Quality related item and actions.
 
 1. Unit tests are needed. The UT framework needs to be selected (e.g. Catch) and applied. [Planned for v3.0.1]
 
-2. Functional tests. Python scripts shall be updated. See the [proposal](https://github.com/WojciechRynczuk/vcdMaker/wiki/New-comparison-tests). [Planned for v3.0.1]
+~~2. Functional tests. Python scripts shall be updated. See the [proposal](https://github.com/WojciechRynczuk/vcdMaker/wiki/New-comparison-tests). [Planned for v3.0.1]~~
 
 3. Ctest usage. Unit tests as well as functional tests to be executed by ctest(cmake). [Planned for v3.0.1]
 
@@ -27,7 +27,11 @@ Quality related item and actions.
 
 5. Independent Doxygen documentation. E.g. use markdown as in Eigen.
 
-6. Static Analysis. E.g. Scan Coverity. [Planned for v3.0.1]
+~~6. Static Analysis. E.g. Scan Coverity. [Planned for v3.0.1]~~
+
+7. 'cmake' shall be split. [Planned for v3.0.1].
+
+8. While adding new signals to the database just names are checked. What if the signal's size is 0? What if different size or type is provided for the same signal name? [Planned for v3.0.1]
 
 ## New features
 The future of the vcdMaker!
@@ -56,10 +60,12 @@ The future of the vcdMaker!
 
 10. Instrumentation. Adding artificial signals (sums, lesser/greater, filtering, etc.) [Planned after v3.0.1]
 
+11. Parsing the log line endings. All formats shall be acceptable in all systems (e.g. '\r\n' in Linux). That's because many serial terminals show the log properly just for 'r\n'. [Planned for v3.0.1].
+
 ## Updates
 Items required to be done before creating a new release.
 
-1. Windows installer. Bootstrapper versioning shall be clarified. [Planned for v3.0.1]
+ ~~1. Windows installer. Bootstrapper versioning shall be clarified. [Planned for v3.0.1]~~
 
 2. User Guide for v3.0.1. [Planned for v3.0.1]
 
