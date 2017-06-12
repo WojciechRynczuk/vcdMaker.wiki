@@ -8,9 +8,9 @@ This section spots solutions to be reworked. Just to make things better or more 
   * A separate container for every signal (makes merging more difficult)
   * A pointer to a signal descriptor goes with every signal [Planned for v3.0.1]
 
-2. Exception handling code is duplicated for vcdMaker and vcdMerge. It shall be common. [Planned for v3.0.1]
+~~2. Exception handling code is duplicated for vcdMaker and vcdMerge. It shall be common. [Planned for v3.0.1]~~
 
-3. Warnings could be enumerated so as it would be easier to refer to them in the user manual.
+~~3. Warnings could be enumerated so as it would be easier to refer to them in the user manual.~~
 
 4. Parsing sources could be parallel (let's use C++ enhancements). It leads to another problem: synchronizing the output information on the standard output.
 
@@ -60,7 +60,7 @@ The future of the vcdMaker!
 
 10. Instrumentation. Adding artificial signals (sums, lesser/greater, filtering, etc.) [Planned after v3.0.1]
 
-11. Parsing the log line endings. All formats shall be acceptable in all systems (e.g. '\r\n' in Linux). That's because many serial terminals show the log properly just for 'r\n'. [Planned for v3.0.1].
+~~11. Parsing the log line endings. All formats shall be acceptable in all systems (e.g. '\r\n' in Linux). That's because many serial terminals show the log properly just for 'r\n'. [Planned for v3.0.1].~~
 
 ## Updates
 Items required to be done before creating a new release.
