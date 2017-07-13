@@ -21,7 +21,7 @@ Quality related item and actions.
 
 2. ~~Functional tests. Python scripts shall be updated. See the [proposal](https://github.com/WojciechRynczuk/vcdMaker/wiki/New-comparison-tests). [Planned for v3.0.1]~~
 
-3. Ctest usage. Unit tests as well as functional tests to be executed by ctest(cmake). [Planned for v3.0.1]
+3. ~~Ctest usage. Unit tests as well as functional tests to be executed by ctest(cmake). [Planned for v3.0.1]~~
 
 4. Code documentation. Let's create some diagrams using PlantUML. [Planned for v3.0.1]
 
