@@ -44,10 +44,8 @@ The syntax of the XML file can be verified with the provided DTD file:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-<!ELEMENT signals   (   vector*,
-                        real*,
-                        event*)
->
+<!ELEMENT signals   (vector | real | event)*>
+
 <!ELEMENT vector    (   line,
                         timestamp,
                         name,
@@ -78,7 +76,7 @@ To parse the original vcdMaker format one could use the configuration file below
 <signals>
 
 <vector>
-    <line>^#([[:d:]]+) ([[:graph:]]+) ([[:d:]]+) ([[:d:]]+).\r?\n</line>
+    <line>^#([[:d:]]+) ([[:graph:]]+) ([[:d:]]+) ([[:d:]]+)( +.*)?</line>
     <timestamp>1</timestamp>
     <name>2</name>
     <value>3</value>
@@ -86,14 +84,14 @@ To parse the original vcdMaker format one could use the configuration file below
 </vector>
 
 <real>
-    <line>^#([[:d:]]+) ([[:graph:]]+) ([[:d:][:punct:]]+) f.\r?\n</line>
+    <line>^#([[:d:]]+) ([[:graph:]]+) ([[:d:][:punct:]]+) f( +.*)?</line>
     <timestamp>1</timestamp>
     <name>2</name>
     <value>3</value>
 </real>
 
 <event>
-    <line>^#([[:d:]]+) ([[:graph:]]+) e\r?\n</line>
+    <line>^#([[:d:]]+) ([[:graph:]]+) e( +.*)?</line>
     <timestamp>1</timestamp>
     <name>2</name>
 </event>
