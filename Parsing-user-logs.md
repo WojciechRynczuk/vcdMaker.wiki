@@ -4,7 +4,7 @@ The application shall allow for parsing user logs. The format of the log will be
 The application shall accept additional option:
 -u <log_format_file>
 ### vcdMerge
-The configuration is passed by the first parameter of the source description. The user format shall be passed by the ‘U’ option as follows:: U(<log_format_file>).
+The configuration is passed by the first parameter of the source description. The user format shall be passed by the ‘U’ option as follows:: U{<log_format_file>}.
 ### User log configuration
 The expected XML configuration structure has been described below.
 
