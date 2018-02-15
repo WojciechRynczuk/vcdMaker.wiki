@@ -29,7 +29,7 @@ Quality related item and actions.
 
 6. ~~Static Analysis. E.g. Scan Coverity. [Planned for v3.0.1]~~
 
-7. ~~'cmake' shall be split. [Planned for v3.0.1].
+7. ~~'cmake' shall be split. [Planned for v3.0.1].~~
 
 8. While adding new signals to the database just names are checked. What if the signal's size is 0? What if different size or type is provided for the same signal name? [Planned for v3.0.1]
 
@@ -39,7 +39,7 @@ The future of the vcdMaker!
 1. VCD files parsing. E.g. as an input to vcdMerge.
 
 2. Parsing user logs. [Planned for v3.0.1]
-    * ~~Defining the format in XML
+    * ~~Defining the format in XML~~
     * Creating a common parser interface
 
 3. Parsing user logs examples.
@@ -56,7 +56,7 @@ The future of the vcdMaker!
 
 8. Time and date. Currently the time and the data in the output VCD file are fixed strings.
 
-9. ~~User guide. The origin and the meaning of the provided examples shall be explained. [Planned for v3.0.1]
+9. ~~User guide. The origin and the meaning of the provided examples shall be explained. [Planned for v3.0.1]~~
 
 10. Instrumentation. Adding artificial signals (sums, lesser/greater, filtering, etc.) [Planned after v3.0.1]
 
@@ -67,6 +67,6 @@ Items required to be done before creating a new release.
 
 1. ~~Windows installer. Bootstrapper versioning shall be clarified. [Planned for v3.0.1]~~
 
-2. ~~User Guide for v3.0.1. [Planned for v3.0.1]
+2. ~~User Guide for v3.0.1. [Planned for v3.0.1]~~
 
-3. ~~New samples. [Planned for v3.0.1]
+3. ~~New samples. [Planned for v3.0.1]~~
