@@ -6,7 +6,7 @@ This section spots solutions to be reworked. Just to make things better or more 
 
 1. The names of the signals as well as other properties are stored with every signal's instance. They could be grouped so as to reduce the memory usage. Two solutions were discussed:
     * A separate container for every signal (makes merging more difficult)
-    * A pointer to a signal descriptor goes with every signal [Planned for v3.0.1]
+    * A pointer to a signal descriptor goes with every signal [Planned for v3.1.1]
 
 2. ~~Exception handling code is duplicated for vcdMaker and vcdMerge. It shall be common. [Planned for v3.0.1]~~
 
@@ -33,6 +33,12 @@ Quality related item and actions.
 
 8. While adding new signals to the database just names are checked. What if the signal's size is 0? What if different size or type is provided for the same signal name? [Planned for v3.0.1]
 
+9. Generating code coverage information. [Planned for v3.1.1]
+
+10. Executing unit tests as well as integration tests automatically in the CI cycle. [Planned for v3.1.1]
+
+11. Comparison tests shall compare also the execution standard output so as failing test cases could be automated. [Planned for v3.1.1]
+
 ## New features
 The future of the vcdMaker!
 
@@ -50,17 +56,19 @@ The future of the vcdMaker!
 
 5. Time multiplier. VCD format allows for time stamps specified in 10x or 100x of units. The option could be provided to vcdMaker and vcdMerge.
 
-6. OS X version with the corresponding installer. [Planned for v3.0.1]
+6. OS X version with the corresponding installer. [Planned for v3.1.1]
 
 7. Compact VCD files. The output VCD files could be smaller by hashing signal names. Maybe this could be provided as an option to be enabled (e.g. -c).
 
-8. Time and date. Currently the time and the data in the output VCD file are fixed strings.
+8. Time and date. Currently the time and the data in the output VCD file are fixed strings. [Planned for v3.0.1]
 
 9. ~~User guide. The origin and the meaning of the provided examples shall be explained. [Planned for v3.0.1]~~
 
 10. Instrumentation. Adding artificial signals (sums, lesser/greater, filtering, etc.) [Planned after v3.0.1]
 
 11. ~~Parsing the log line endings. All formats shall be acceptable in all systems (e.g. '\r\n' in Linux). That's because many serial terminals show the log properly just for 'r\n'. [Planned for v3.0.1].~~
+
+12. CSV output generation. [Planned for v4.0.1]
 
 ## Updates
 Items required to be done before creating a new release.
