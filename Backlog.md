@@ -31,7 +31,7 @@ Quality related item and actions.
 
 7. ~~'cmake' shall be split. [Planned for v3.0.1].~~
 
-8. While adding new signals to the database just names are checked. What if the signal's size is 0? What if different size or type is provided for the same signal name? [Planned for v3.0.1]
+8. ~~While adding new signals to the database just names are checked. What if the signal's size is 0? What if different size or type is provided for the same signal name? [Planned for v3.0.1]~~
 
 9. Generating code coverage information. [Planned for v3.1.1]
 
@@ -60,7 +60,7 @@ The future of the vcdMaker!
 
 7. Compact VCD files. The output VCD files could be smaller by hashing signal names. Maybe this could be provided as an option to be enabled (e.g. -c).
 
-8. Time and date. Currently the time and the data in the output VCD file are fixed strings. [Planned for v3.0.1]
+8. ~~Time and date. Currently the time and the data in the output VCD file are fixed strings. [Planned for v3.0.1]~~
 
 9. ~~User guide. The origin and the meaning of the provided examples shall be explained. [Planned for v3.0.1]~~
 
