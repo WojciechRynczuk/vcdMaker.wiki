@@ -154,7 +154,7 @@ If txt(1) is "XYZ" while txt(2) is ".ABC" the output string will be:
 This must be a valid integer expression. The timestamps do not have appear in the ascending order. Signals will be properly sorted by a tool. The line() function returns the processed log line number.
 
 ## Name expression
-This must be a valid string expression. The name of the signal shall follow the guideline presented in the chapter 5.1.3.
+This must be a valid string expression. The name of the signal shall follow the vcdMaker signal schema.
 
 ## Value expression
 For a vector signal this must be a valid integer expression. The line() function returns always 0.
