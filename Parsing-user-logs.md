@@ -15,23 +15,23 @@ The expected XML configuration structure has been described below.
 
 <vector>
     <line> Regular expression describing the line including group matching </line>
-    <timestamp> E.g. ‘\1’ or’ 60*\1 + \2’ (for min:sec format) or ‘hex2dec(\1) ‘</timestamp>
-    <name> Fixed full name or group matching name, e.g. ’\3.Value’</name>
-    <value>The value of the signal. The regex group.</value>
-    <size>The size of the vector.</size> 
+    <timestamp> Timestamp expression </timestamp>
+    <name> Name expression </name>
+    <value> Integer value expression </value>
+    <size> Size expression </size> 
 </vector>
 
 <real>
     <line> Regular expression describing the line including group matching </line>
-    <timestamp> E.g. ‘\1’ or’ 60*\1 + \2’ (for min:sec format) or ‘hex2dec(\1) ‘</timestamp>
-    <name> Fixed full name or group matching name, e.g. ’\3.Value’</name>
-    <value>The value of the signal. The regex group.</value>
+    <timestamp> Timestamp expression </timestamp>
+    <name> Name expression </name>
+    <value> Float value expression </value>
 </real>
 
 <event>
     <line> Regular expression describing the line including group matching </line>
-    <timestamp> E.g. ‘\1’ or’ 60*\1 + \2’ (for min:sec format) or ‘hex2dec(\1) ‘</timestamp>
-    <name> Fixed full name or group matching name, e.g. ’\3.Value’</name>
+    <timestamp> Timestamp expression </timestamp>
+    <name> Name expression </name>
 </event>
 
 …
@@ -76,24 +76,24 @@ To parse the original vcdMaker format one could use the configuration file below
 <signals>
 
 <vector>
-    <line>^#([[:d:]]+) ([[:graph:]]+) ([[:d:]]+) ([[:d:]]+)( +.*)?</line>
-    <timestamp>1</timestamp>
-    <name>2</name>
-    <value>3</value>
-    <size>4</size>
+    <line>#([[:d:]]+) ([[:graph:]]+) ([[:d:]]+) ([[:d:]]+)( +.*)?</line>
+    <timestamp>dec(1)</timestamp>
+    <name>txt(2)</name>
+    <value>dec(3)</value>
+    <size>dec(4)</size>
 </vector>
 
 <real>
-    <line>^#([[:d:]]+) ([[:graph:]]+) ([[:d:][:punct:]]+) f( +.*)?</line>
-    <timestamp>1</timestamp>
-    <name>2</name>
-    <value>3</value>
+    <line>#([[:d:]]+) ([[:graph:]]+) ([[:d:][:punct:]]+) f( +.*)?</line>
+    <timestamp>dec(1)</timestamp>
+    <name>txt(2)</name>
+    <value>flt(3)</value>
 </real>
 
 <event>
-    <line>^#([[:d:]]+) ([[:graph:]]+) e( +.*)?</line>
-    <timestamp>1</timestamp>
-    <name>2</name>
+    <line>#([[:d:]]+) ([[:graph:]]+) e( +.*)?</line>
+    <timestamp>dec(1)</timestamp>
+    <name>txt(2)</name>
 </event>
 
 </signals >
