@@ -98,3 +98,61 @@ To parse the original vcdMaker format one could use the configuration file below
 
 </signals >
 ```
+
+### Expression functions
+There are several functions which can be used to construct signal properties and they have been listed below:
+
+* dec(_group_number_)
+It returns the integer representation of the string provided by the regex capture group. It must be a valid decimal string, e.g. '153'.
+
+* hex(_group_number_)
+It returns the integer representation of the string provided by the regex capture group. It must be a valid hexadecimal string, e.g. 'A78'.
+
+* line()
+It returns the number of the parsed log line. Hint: it allows for parsing logs not containing timestamps at all. It could be useful in some circumstances.
+
+* flt(_group_number_)
+It returns the float representation of the string provided by the regex capture group. It must be a valid float string, e.g. '3.14159'.
+
+* txt(_group_number_)
+It returns the string captured by the regex group. It must be a valid string, e.g. 'Sensor_1'.
+
+_group_number _– decimal integer in the range from 1 to the last index of the given regex group
+
+## Integer expressions
+The integer expression is a combination of arthmetic operators and expression functions. The precedence of operators is traditional. Available operands: '*', '/', '+', '-', '()'.
+
+**Example**
+_10 * (dec(1) + dec(3)) + hex(2)_
+The value of the expression can be easily calculated applying simple arthmetics.
+If dec(1) equals 2, hex(2) equals 0xB and dec(3) equals 5 then the calculated output value is 81.
+
+## Float expressions
+The float expression is a combination of arthmetic operators and the flt() expression function which is the only accepted function in this case. The precedence of operators is traditional. Available operands: '*', '/', '+', '-', '()'.
+
+**Example**
+_2.5 * (flt(1) + flt(2)) – 0.9_
+Again, the value of the expression is based on a simple arthmetic evaluation.
+If flt(1) equals 2.5, flt(2) equals 1.1 then the calculated output value is 8.1.
+
+## String expressions
+It is a combination of strings (in double quotation marks) and regex groups. Available operands: '+'.
+
+**Example**
+_"SomeName." + txt(1) + "OtherName" + txt(2) + "1"_
+So, in the final string 'txt(1)' will be replaced by the first regex capture group while 'txt(2)' will be replaced by the second regex capture group.
+If txt(1) is "XYZ" while txt(2) is ".ABC" the output string will be:
+"SomeName.XYZOtherName.ABC1"
+
+## Timestamp expression
+This must be a valid integer expression. The timestamps do not have appear in the ascending order. Signals will be peoperly sorted by a tool. The line() function returns the processed log line number.
+
+## Name expression
+This must be a valid string expression. The name of the signal shall follow the guideline presented in the chapter 5.1.3.
+
+## Value expression
+For a vector signal this must be a valid integer expression. The line() function returns always 0.
+For a real signal this must be a valid float expression.
+
+## Size expression
+This must be a valid integer expression. The line() function returns always 0.
