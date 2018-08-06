@@ -1,11 +1,11 @@
-### Parsing user logs
+# Parsing user logs
 The application shall allow for parsing user logs. The format of the log will be provided by a user created XML file.
-### vcdMaker
+## vcdMaker
 The application shall accept additional option:
 -u <log_format_file>
-### vcdMerge
+## vcdMerge
 The configuration is passed by the first parameter of the source description. The user format shall be passed by the ‘U’ option as follows:: U{<log_format_file>}.
-### User log configuration
+## User log configuration
 The expected XML configuration structure has been described below.
 
 ```xml
@@ -99,7 +99,7 @@ To parse the original vcdMaker format one could use the configuration file below
 </signals >
 ```
 
-### Expression functions
+## Expression functions
 There are several functions which can be used to construct signal properties and they have been listed below:
 
 * dec(_group_number_)
@@ -117,12 +117,13 @@ It returns the float representation of the string provided by the regex capture 
 * txt(_group_number_)
 It returns the string captured by the regex group. It must be a valid string, e.g. 'Sensor_1'.
 
-_group_number _– decimal integer in the range from 1 to the last index of the given regex group
+* _group_number_– decimal integer in the range from 1 to the last index of the given regex group
 
 ## Integer expressions
 The integer expression is a combination of arthmetic operators and expression functions. The precedence of operators is traditional. Available operands: '*', '/', '+', '-', '()'.
 
 **Example**
+
 _10 * (dec(1) + dec(3)) + hex(2)_
 The value of the expression can be easily calculated applying simple arthmetics.
 If dec(1) equals 2, hex(2) equals 0xB and dec(3) equals 5 then the calculated output value is 81.
@@ -131,6 +132,7 @@ If dec(1) equals 2, hex(2) equals 0xB and dec(3) equals 5 then the calculated ou
 The float expression is a combination of arthmetic operators and the flt() expression function which is the only accepted function in this case. The precedence of operators is traditional. Available operands: '*', '/', '+', '-', '()'.
 
 **Example**
+
 _2.5 * (flt(1) + flt(2)) – 0.9_
 Again, the value of the expression is based on a simple arthmetic evaluation.
 If flt(1) equals 2.5, flt(2) equals 1.1 then the calculated output value is 8.1.
@@ -139,6 +141,7 @@ If flt(1) equals 2.5, flt(2) equals 1.1 then the calculated output value is 8.1.
 It is a combination of strings (in double quotation marks) and regex groups. Available operands: '+'.
 
 **Example**
+
 _"SomeName." + txt(1) + "OtherName" + txt(2) + "1"_
 So, in the final string 'txt(1)' will be replaced by the first regex capture group while 'txt(2)' will be replaced by the second regex capture group.
 If txt(1) is "XYZ" while txt(2) is ".ABC" the output string will be:
