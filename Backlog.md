@@ -33,20 +33,22 @@ Quality related item and actions.
 
 8. ~~While adding new signals to the database just names are checked. What if the signal's size is 0? What if different size or type is provided for the same signal name? [Planned for v3.0.1]~~
 
-9. Generating code coverage information. [Planned for v3.1.1]
+9. Generating code coverage information. Use Coveralls. [Planned for v3.1.1]
 
 10. Executing unit tests as well as integration tests automatically in the CI cycle. [Planned for v3.1.1]
 
 11. Comparison tests shall compare also the execution standard output so as failing test cases could be automated. [Planned for v3.1.1]
+
+12. Valgrind check by Travis.
 
 ## New features
 The future of the vcdMaker!
 
 1. VCD files parsing. E.g. as an input to vcdMerge.
 
-2. Parsing user logs. [Planned for v3.0.1]
+2. ~~Parsing user logs. [Planned for v3.0.1]~~
     * ~~Defining the format in XML~~
-    * Creating a common parser interface
+    * ~~Creating a common parser interface~~
 
 3. Parsing user logs examples.
     * STM Studio alike output
