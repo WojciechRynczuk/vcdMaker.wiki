@@ -14,6 +14,8 @@ This section spots solutions to be reworked. Just to make things better or more 
 
 4. Parsing sources could be parallel (let's use C++ enhancements). It leads to another problem: synchronizing the output information on the standard output.
 
+5. Flex and Bison auto-generated files can be generated on the fly. This could be integrated to cmake as well as VS.
+
 ## Quality
 Quality related item and actions.
 
