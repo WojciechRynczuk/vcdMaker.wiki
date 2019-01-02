@@ -43,6 +43,10 @@ Quality related item and actions.
 
 12. Valgrind check by Travis.
 
+13. Convert vcd examples to 64-bit vector formats.
+
+14. Add instructions on handling tar/zip archives.
+
 ## New features
 The future of the vcdMaker!
 
