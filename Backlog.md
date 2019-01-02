@@ -16,6 +16,23 @@ This section spots solutions to be reworked. Just to make things better or more 
 
 5. Flex and Bison auto-generated files can be generated on the fly. This could be integrated to cmake as well as VS.
 
+6. Cmake shall generate statically linked binaries for the zip
+    * https://stackoverflow.com/questions/38694058/cmake-linking-statically-against-libgcc-and-libstdc-into-a-shared-library
+    * set(CMAKE_EXE_LINKER_FLAGS " -static")
+      target_link_libraries(myLib -static-libgcc -static-libstdc++)
+      added in commonTarget.cmake
+    * Check dynamically linked libraries
+      ldd vcdMaker
+      objdump -p vcdMaker | grep NEEDED
+    * Fedora needs static libraries
+      yum install libstdc++-static.x86_64
+      yum install glibc-static.x86_64
+    * Check by
+      yum list installed
+      yum install search _libname_
+
+7. VS shall also generate statically linked version of the package.
+
 ## Quality
 Quality related item and actions.
 
